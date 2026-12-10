@@ -2,7 +2,7 @@
 # Do Delivery Delays or Higher Shipping Costs Matter More?
 ### Evidence from Brazilian E-Commerce
 
-**Team (Group 1):** Long Tran The, Quan Do Viet, Hoang Nguyen Duc
+**Author:** Long Tran The
 **Proposal date:** October 22, 2026
 
 📄 Full proposal: [Data Proposal.pdf](Data%20Proposal.pdf)
